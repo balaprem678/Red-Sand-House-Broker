@@ -1,0 +1,7 @@
+.user_login_page~.backdrop-blur {
+  display: none;
+}
+
+.user_login_page~.footer {
+  display: none;
+}

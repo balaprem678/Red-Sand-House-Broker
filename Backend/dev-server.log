@@ -1,0 +1,5 @@
+◇ injected env (0) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+Connected to Database
+Server is running on http://localhost:5000
+Swagger docs available at http://localhost:5000/api-docs
+[0mGET /api/properties?limit=200&show_all=true [32m200[0m 155.775 ms - 7494[0m
